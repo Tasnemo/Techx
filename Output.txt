@@ -1,0 +1,11 @@
+Test: I absolutely love this product. It works perfectly.
+Sentiment: Positive
+
+Test: This is the worst experience I have ever had.
+Sentiment: Negative
+
+Test: The package arrived on Tuesday.
+Sentiment: Neutral
+
+
+Process finished with exit code 0
